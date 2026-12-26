@@ -1,0 +1,32 @@
+1:"$Sreact.fragment"
+2:"/_next/static/chunks/3cvjishenn69j.js"
+3:"/_next/static/chunks/1vi0e-tvmt_jp.js"
+4:I[51408,["$2","$3"],"Ground"]
+5:I[70119,["$2","$3"],"Header"]
+6:"/_next/static/chunks/12zzghlqdi8c5.js"
+7:I[39756,["$6"],"default"]
+8:I[37457,["$6"],"default"]
+9:I[22016,["$2","$3"],""]
+a:I[2355,["$2","$3"],"Analytics"]
+11:I[97367,["$6"],"OutletBoundary"]
+12:"$Sreact.suspense"
+15:"ViewportBoundary"
+16:I[97367,["$6"],"$15"]
+17:"MetadataBoundary"
+18:I[97367,["$6"],"$17"]
+19:I[27201,["$6"],"IconMark"]
+:HL["/_next/static/chunks/0idobupjyt9fa.css","style"]
+c:X
+f:X
+f:C
+10:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","main",null,{"id":"main","data-tone":"paper","className":"wrap","style":{"display":"grid","alignContent":"center","justifyItems":"start","gap":24,"minHeight":"100svh"},"children":[["$","h1",null,{"style":{"fontSize":"var(--h1)"},"children":"This page doesn’t exist"}],["$","p",null,{"style":{"fontSize":"var(--lead)"},"children":"The address may be mistyped, or the page has moved."}],["$","$L9",null,{"className":"btn","href":"/","children":"Go to the home page"}]]}],null,["$","$L11",null,{"children":["$","$12",null,{"name":"Next.MetadataOutlet","children":"$@13"}]}]]}],"p":"$@14","v":null,"s":"$c"}}]]
+d:[["children",{"s":"/_not-found","h":96,"d":{"r":["$","$1","c",{"children":[null,["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}]}]]}],"p":"$@e","v":"$f","s":"$c"},"c":"$Q10"}]]
+0:{"t":{"t":{"s":"","h":80,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/_next/static/chunks/0idobupjyt9fa.css","precedence":"next"}],["$","script","script-0",{"src":"/_next/static/chunks/3cvjishenn69j.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/1vi0e-tvmt_jp.js","async":true}]],["$","html",null,{"lang":"en","className":"V57jXW_variable vy8r0q_variable","data-scroll-behavior":"smooth","suppressHydrationWarning":true,"children":[["$","head",null,{"children":["$","script",null,{"dangerouslySetInnerHTML":{"__html":"try{var d=document.documentElement;d.dataset.theme=\"dark\";var calm=matchMedia(\"(prefers-reduced-motion: reduce)\").matches;if(!calm)d.dataset.motion=\"full\";if(location.pathname===\"/\"&&!location.hash&&!sessionStorage.getItem(\"mf-intro\")&&(!calm||matchMedia(\"(pointer: coarse)\").matches)){d.dataset.intro=\"play\";setTimeout(function(){if(!window.mfIntro)delete d.dataset.intro},7000)}}catch(e){}"}}]}],["$","body",null,{"children":[["$","a",null,{"className":"btn skip","href":"#main","children":"Skip to content"}],["$","$L4",null,{}],["$","$L5",null,{}],["$","$L7",null,{"parallelRouterKey":"children","template":["$","$L8",null,{}],"notFound":[["$","main",null,{"id":"main","data-tone":"paper","className":"wrap","style":{"display":"grid","alignContent":"center","justifyItems":"start","gap":24,"minHeight":"100svh"},"children":[["$","h1",null,{"style":{"fontSize":"var(--h1)"},"children":"This page doesn’t exist"}],["$","p",null,{"style":{"fontSize":"var(--lead)"},"children":"The address may be mistyped, or the page has moved."}],["$","$L9",null,{"className":"btn","href":"/","children":"Go to the home page"}]]}],[]]}],["$","$La",null,{}]]}]]}]]}],"p":"$@b","v":null,"s":"$c"},"c":"$Qd"},"h":{"r":["$","$1","h",{"children":[["$","meta",null,{"name":"robots","content":"noindex"}],["$","$L16",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}],["$","meta","2",{"name":"theme-color","content":"#07110f"}]]}],["$","$L18",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$12",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"NEXORA, designer and developer"}],["$","meta","1",{"name":"description","content":"NEXORA: identities, digital experiences and websites by Abdulrahman Elnabtity, since 2020."}],["$","meta","2",{"property":"og:title","content":"NEXORA, designer and developer"}],["$","meta","3",{"property":"og:description","content":"NEXORA: identities, digital experiences and websites by Abdulrahman Elnabtity, since 2020."}],["$","meta","4",{"property":"og:url","content":"https://nexora-studio-mf26.netlify.app/"}],["$","meta","5",{"property":"og:site_name","content":"NEXORA"}],["$","meta","6",{"property":"og:image","content":"https://nexora-studio-mf26.netlify.app/opengraph-image.jpg?opengraph-image.186vxr3u11zct.jpg"}],["$","meta","7",{"property":"og:image:type","content":"image/jpeg"}],["$","meta","8",{"property":"og:image:width","content":"1200"}],["$","meta","9",{"property":"og:image:height","content":"630"}],["$","meta","10",{"property":"og:image:alt","content":"NEXORA, designer and developer\n"}],["$","meta","11",{"property":"og:type","content":"website"}],["$","meta","12",{"name":"twitter:card","content":"summary_large_image"}],["$","meta","13",{"name":"twitter:title","content":"NEXORA, designer and developer"}],["$","meta","14",{"name":"twitter:description","content":"NEXORA: identities, digital experiences and websites by Abdulrahman Elnabtity, since 2020."}],["$","meta","15",{"name":"twitter:image","content":"https://nexora-studio-mf26.netlify.app/opengraph-image.jpg?opengraph-image.186vxr3u11zct.jpg"}],["$","meta","16",{"name":"twitter:image:alt","content":"NEXORA, designer and developer\n"}],["$","meta","17",{"name":"twitter:image:type","content":"image/jpeg"}],["$","meta","18",{"name":"twitter:image:width","content":"1200"}],["$","meta","19",{"name":"twitter:image:height","content":"630"}],["$","link","20",{"rel":"icon","href":"/icon.svg?icon.1u7fkv1aitcwd.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","21",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1a","v":null,"s":"$c"}},"u":"$@1b","b":"nEdgFlEakPpQNrITA62A5"}
+13:null
+c:300
+1b:true
+c:C
+e:"$undefined"
+b:"$undefined"
+1a:"$undefined"
+14:"$undefined"

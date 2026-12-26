@@ -1,0 +1,6 @@
+canvas.sea{position:absolute;inset:0;width:100%;height:100%;display:block;z-index:0}
+.has-sea{color:#fff;--fg:#fff;--soft:#f1efff}
+.has-sea>[data-part=who]{visibility:hidden!important}
+.has-sea>[data-part=who] *{visibility:hidden!important}
+.has-sea h1,.has-sea p{color:#fff;text-shadow:0 2px 18px #0008;pointer-events:none}
+.has-sea>h1,.has-sea>p,.has-sea>div:not([data-part=who]){z-index:1}
