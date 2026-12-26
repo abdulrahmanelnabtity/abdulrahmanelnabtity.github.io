@@ -1,5 +1,5 @@
 (()=>{
-const F='Makarios Faiz',N='NEXORA';
+const F='NEXORA',N='NEXORA';
 const P=[
 ['DONVARE','Fashion store',N,'#c9a14a','/nexora/donvare.jpg','A complete shop, from visual direction to development. Dark luxury built around one line: Wear The Difference.','Arabic and English, ordering through WhatsApp',[['Open the site','https://amazing-ticket-w46ez.ship.place/']]],
 ['Sanad','Dental clinic, concept',N,'#2f5b9a','/nexora/sanad.webp','A simple, bright identity that makes visiting a dentist feel reassuring.','Brand identity',[]],
