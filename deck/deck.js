@@ -3,9 +3,9 @@ const F='NEXORA',N='NEXORA';
 const P=[
 ['DONVARE','Fashion store',N,'#c9a14a','/nexora/donvare.jpg','A complete shop, from visual direction to development. Dark luxury built around one line: Wear The Difference.','Arabic and English, ordering through WhatsApp',[['Open the site','https://amazing-ticket-w46ez.ship.place/']]],
 ['Sanad','Dental clinic, concept',N,'#2f5b9a','/nexora/sanad.webp','A simple, bright identity that makes visiting a dentist feel reassuring.','Brand identity',[]],
-['MakBook','3D landing page',F,'#a56bff','/work/makbook-c1.jpg','An interactive MacBook Pro page. Scrolling drives the laptop, the images and the text.','React, Three.js, GSAP, Tailwind CSS',[['Read about it','/work/makbook/'],['Open the site','https://gsap-macbook-lovat.vercel.app']]],
-['Hoodis3D','3D product page',F,'#8fd0e0','/work/hoodis3d-1.jpg','Turn the 3D hoodie, change its colour and watch the character look around.','React 19, Three.js, GSAP, Tailwind CSS',[['Read about it','/work/hoodis3d/'],['Open the site','https://hoodis3-d.vercel.app/']]],
-['E-Commerce','Online shop',F,'#2fae5c','/work/store-1.jpg','Browse, fill a cart, keep a wishlist, check out and see past orders.','React, Axios, Formik, Yup, Tailwind CSS',[['Read about it','/work/e-commerce/'],['Open the site','https://e-commarce-seven.vercel.app/']]],
+['MakBook','3D landing page',F,'#a56bff','/work/makbook-c1.jpg','An interactive MacBook Pro page. Scrolling drives the laptop, the images and the text.','React, Three.js, GSAP, Tailwind CSS',[['Read about it','/work/makbook/'],['Open the site','https://gsap-macbook-teal.vercel.app']]],
+['Hoodis3D','3D product page',F,'#8fd0e0','/work/hoodis3d-1.jpg','Turn the 3D hoodie, change its colour and watch the character look around.','React 19, Three.js, GSAP, Tailwind CSS',[['Read about it','/work/hoodis3d/'],['Open the site','https://hoodis3-d-six.vercel.app/']]],
+['E-Commerce','Online shop',F,'#2fae5c','/work/store-1.jpg','Browse, fill a cart, keep a wishlist, check out and see past orders.','React, Axios, Formik, Yup, Tailwind CSS',[['Read about it','/work/e-commerce/'],['Open the site','https://e-commarce-neon.vercel.app/']]],
 ['Mealify','Restaurant page',F,'#c3161c','/work/mealify.jpg','A restaurant page with a menu, chefs and a gallery.','Website',[['Open the site','https://mealify-beta.vercel.app']]],
 ['Daniels','Designer portfolio',F,'#4f86a8','/work/daniels.jpg','A one-page portfolio for a designer.','Website',[['Open the site','https://daniels-cyan.vercel.app']]]];
 const calm=matchMedia('(prefers-reduced-motion: reduce)');
